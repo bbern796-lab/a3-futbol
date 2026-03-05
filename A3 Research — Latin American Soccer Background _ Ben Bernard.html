@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<!-- saved from url=(0056)file:///C:/Users/benbe/Downloads/a3-research-ben-v2.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=1200">
+<title>A3 Research — Latin American Soccer Background | Ben Bernard</title>
+<link href="./A3 Research — Latin American Soccer Background _ Ben Bernard_files/css2" rel="stylesheet">
+<style>
+/* ── RESET & ROOT ── */
+:root {
+  --green:  #2D6A4F;
+  --gold:   #C9A84C;
+  --ink:    #1A1A18;
+  --mid:    #4A4A44;
+  --muted:  #8A8880;
+  --line:   #D8D0C0;
+  --bg:     #FAFAF7;
+  --panel:  #F0EBE0;
+  --blue:   #1A4A8C;
+  --red:    #8B2020;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { min-width: 1200px; }
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 300;
+  line-height: 1.7;
+  min-width: 1200px;
+}
+
+/* ── PAGE SHELL ── */
+.page {
+  width: 1160px;
+  margin: 0 auto;
+  padding: 56px 0 80px;
+}
+
+/* ── DOCUMENT HEADER ── */
+.doc-header {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  align-items: end;
+  gap: 32px;
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: 28px;
+  margin-bottom: 56px;
+}
+.doc-eyebrow {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+.doc-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+.doc-title em { color: var(--green); font-style: italic; }
+.doc-meta {
+  text-align: right;
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  color: var(--muted);
+  line-height: 1.9;
+}
+
+/* ── SECTION ── */
+.section { margin-bottom: 72px; }
+
+.sec-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--green);
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.sec-label::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+.sec-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 18px;
+}
+
+p {
+  font-size: 14px;
+  color: var(--mid);
+  line-height: 1.75;
+  margin-bottom: 14px;
+}
+p strong { color: var(--ink); font-weight: 500; }
+cite { font-family: 'DM Mono', monospace; font-size: 9px; color: var(--muted); }
+
+/* ── CALLOUT ── */
+.callout {
+  background: rgba(45,106,79,0.07);
+  border-left: 3px solid var(--green);
+  padding: 14px 20px;
+  margin: 20px 0;
+  font-size: 13px;
+  color: var(--mid);
+  line-height: 1.65;
+  border-radius: 0 3px 3px 0;
+}
+.callout strong { color: var(--green); }
+
+/* ── MINDMAP ── */
+.mm-wrap {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 40px 40px 32px;
+  margin: 24px 0;
+  position: relative;
+}
+.mm-wrap::before {
+  content: 'RESEARCH MINDMAP — 8 ASSIGNED TOPICS';
+  position: absolute;
+  top: 14px; right: 20px;
+  font-family: 'DM Mono', monospace;
+  font-size: 8px;
+  letter-spacing: 0.22em;
+  color: var(--line);
+  text-transform: uppercase;
+}
+
+/* SVG mindmap */
+.mm-svg-container {
+  width: 100%;
+  height: 420px;
+  position: relative;
+}
+.mm-svg-container svg {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+}
+
+/* Mindmap nodes positioned absolutely */
+.mm-node-abs {
+  position: absolute;
+  background: white;
+  border: 1.5px solid var(--line);
+  border-radius: 3px;
+  padding: 10px 14px;
+  font-size: 12px;
+  color: var(--ink);
+  text-align: center;
+  line-height: 1.35;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  transform: translate(-50%, -50%);
+}
+.mm-node-abs.hi {
+  border-color: var(--green);
+  background: rgba(45,106,79,0.06);
+}
+.mm-node-abs .ntag {
+  display: block;
+  font-family: 'DM Mono', monospace;
+  font-size: 8px;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  margin-top: 3px;
+  text-transform: uppercase;
+}
+.mm-center-node {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  background: var(--green);
+  color: white;
+  border-radius: 50%;
+  width: 136px;
+  height: 136px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.35;
+  box-shadow: 0 4px 20px rgba(45,106,79,0.3);
+}
+
+/* Bottom row of extra nodes */
+.mm-bottom-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 12px;
+}
+.mm-bottom-node {
+  background: white;
+  border: 1.5px solid var(--line);
+  border-radius: 3px;
+  padding: 10px 14px;
+  font-size: 12px;
+  color: var(--ink);
+  text-align: center;
+  line-height: 1.35;
+}
+.mm-bottom-node.hi { border-color: var(--green); background: rgba(45,106,79,0.06); }
+.mm-bottom-node .ntag {
+  display: block;
+  font-family: 'DM Mono', monospace;
+  font-size: 8px;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  margin-top: 3px;
+  text-transform: uppercase;
+}
+
+/* ── TIMELINE ── */
+.timeline {
+  position: relative;
+  padding-left: 36px;
+  margin: 24px 0;
+}
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 12px; top: 6px; bottom: 6px;
+  width: 2px;
+  background: linear-gradient(180deg, var(--green), var(--gold));
+}
+.tl-item {
+  position: relative;
+  margin-bottom: 26px;
+  padding-left: 12px;
+}
+.tl-item::before {
+  content: '';
+  position: absolute;
+  left: -30px; top: 5px;
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  background: var(--green);
+  border: 2px solid white;
+  box-shadow: 0 0 0 2px var(--green);
+}
+.tl-item.gold::before { background: var(--gold); box-shadow: 0 0 0 2px var(--gold); }
+.tl-year {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  color: var(--green);
+  margin-bottom: 2px;
+  letter-spacing: 0.05em;
+}
+.tl-item.gold .tl-year { color: var(--gold); }
+.tl-name { font-size: 14px; font-weight: 500; color: var(--ink); margin-bottom: 2px; }
+.tl-body { font-size: 13px; color: var(--mid); line-height: 1.55; }
+
+/* ── CLUB CARDS ── */
+.club-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 24px 0;
+}
+.club-card {
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  overflow: hidden;
+  background: white;
+}
+.club-color-bar { height: 8px; }
+.club-body { padding: 18px 18px 16px; }
+.club-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+.club-nick {
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+.club-facts { font-size: 12px; color: var(--mid); line-height: 1.65; }
+.club-facts span { display: block; }
+.club-facts strong { color: var(--ink); font-weight: 500; }
+.badge {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 3px 10px;
+  border-radius: 2px;
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: white;
+}
+
+/* ── TAXONOMY TABLE ── */
+.tax-wrap {
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  overflow: hidden;
+  margin: 24px 0;
+}
+.tax-head {
+  display: grid;
+  grid-template-columns: 200px 1fr 1fr;
+  background: var(--ink);
+}
+.tax-head div {
+  padding: 11px 18px;
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: white;
+}
+.tax-head .col-a { background: #1B3A6B; }
+.tax-head .col-b { background: #1A4A2A; }
+.tax-row {
+  display: grid;
+  grid-template-columns: 200px 1fr 1fr;
+  border-top: 1px solid var(--line);
+}
+.tax-row:nth-child(even) { background: var(--panel); }
+.tax-row:nth-child(odd)  { background: white; }
+.tax-label {
+  padding: 14px 18px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink);
+  border-right: 1px solid var(--line);
+}
+.tax-label .cat {
+  display: block;
+  font-family: 'DM Mono', monospace;
+  font-size: 8px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 2px;
+  font-weight: 400;
+}
+.tax-cell {
+  padding: 14px 18px;
+  font-size: 12px;
+  color: var(--mid);
+  line-height: 1.55;
+  border-right: 1px solid var(--line);
+}
+.tax-cell:last-child { border-right: none; }
+.tax-cell.highlight { color: var(--green); font-weight: 500; }
+
+/* ── RITUAL CARDS ── */
+.ritual-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin: 24px 0;
+}
+.ritual-card {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 16px 18px;
+  position: relative;
+  overflow: hidden;
+}
+.ritual-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; bottom: 0;
+  width: 3px;
+}
+.ritual-card.pre::before  { background: var(--gold); }
+.ritual-card.dur::before  { background: var(--blue); }
+.ritual-card.post::before { background: var(--red); }
+.ritual-card.gen::before  { background: var(--green); }
+.ritual-phase {
+  font-family: 'DM Mono', monospace;
+  font-size: 8px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 5px;
+}
+.ritual-title { font-size: 13px; font-weight: 500; color: var(--ink); margin-bottom: 6px; }
+.ritual-body  { font-size: 12px; color: var(--mid); line-height: 1.55; }
+
+/* ── BUBBLE CHART ── */
+.bubble-wrap {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 40px 32px 28px;
+  margin: 24px 0;
+  position: relative;
+}
+.bubble-wrap::before {
+  content: 'KEY CONCEPTS — BUBBLE SIZE = CULTURAL SIGNIFICANCE';
+  position: absolute;
+  top: 13px; left: 20px;
+  font-family: 'DM Mono', monospace;
+  font-size: 8px;
+  letter-spacing: 0.2em;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+.bubble-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+.bubble {
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 500;
+  color: white;
+  line-height: 1.2;
+  flex-shrink: 0;
+}
+
+/* ── LANGUAGE TABLE ── */
+.lang-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 13px;
+}
+.lang-table thead th {
+  background: var(--ink);
+  color: white;
+  padding: 11px 16px;
+  text-align: left;
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 400;
+}
+.lang-table tbody td {
+  padding: 11px 16px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+  line-height: 1.5;
+}
+.lang-table tbody tr:nth-child(even) td { background: var(--panel); }
+.lang-table tbody tr:nth-child(odd)  td { background: white; }
+.lang-table .term  { font-weight: 500; color: var(--ink); font-style: italic; }
+.lang-table .trans { color: var(--green); font-family: 'DM Mono', monospace; font-size: 11px; }
+.lang-table .ctx   { color: var(--mid); font-size: 12px; }
+
+/* ── EVENTS GRID ── */
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin: 24px 0;
+}
+.event-card {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 16px 18px 14px;
+}
+.event-year {
+  font-family: 'DM Mono', monospace;
+  font-size: 22px;
+  color: var(--green);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+.event-name { font-size: 13px; font-weight: 500; color: var(--ink); margin-bottom: 5px; }
+.event-body { font-size: 12px; color: var(--mid); line-height: 1.55; }
+
+/* ── REFERENCES ── */
+.references {
+  background: var(--panel);
+  border-top: 2px solid var(--ink);
+  padding: 36px 40px 40px;
+  margin-top: 72px;
+  border-radius: 0 0 4px 4px;
+}
+.ref-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+.ref-item {
+  font-size: 12px;
+  color: var(--mid);
+  line-height: 1.6;
+  margin-bottom: 9px;
+  padding-left: 22px;
+  text-indent: -22px;
+}
+.ref-item a { color: var(--green); text-decoration: none; }
+.ref-item a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<!-- ════════════════ HEADER ════════════════ -->
+<div class="doc-header">
+  <div>
+    <div class="doc-eyebrow">INFO 2680-002 &nbsp;·&nbsp; Assignment 3 &nbsp;·&nbsp; Group Research Synthesis &nbsp;·&nbsp; Background Section</div>
+    <div class="doc-title">Latin American <em>Fútbol</em> — Background Research</div>
+  </div>
+  <div class="doc-meta">
+    Researcher: Benjamin Bernard<br>
+    Role: Background — Soccer Origins &amp; Culture<br>
+    Option 1: Hockey → Latin American Soccer<br>
+    Course: Intercultural Perspectives &amp; Information Design<br>
+    Instructor: Dr. Carlos Fiorentino
+  </div>
+</div>
+
+
+<!-- ════════════════ SECTION 1 — MINDMAP ════════════════ -->
+<div class="section">
+  <div class="sec-label">01</div>
+  <div class="sec-title">Research Overview — Mindmap</div>
+  <p>The eight research topics map onto three core cultural pillars of Latin American soccer: <strong>historical foundation</strong>, <strong>living rituals</strong>, and <strong>symbolic language</strong>. These pillars are deeply interconnected — club symbols carry historical meaning, rituals reinforce identity, and language encodes both.</p>
+
+  <div class="mm-wrap">
+    <div class="mm-svg-container" id="mm-container">
+      <!-- SVG lines drawn by JS -->
+      <svg id="mm-lines" style="position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none;"><line x1="539.3333740234375" y1="210" x2="194.15625" y2="75.59375" stroke="#D8D0C0" stroke-width="1.5"></line><line x1="539.3333740234375" y1="210" x2="539.3333358764648" y2="33.59375" stroke="#D8D0C0" stroke-width="1.5"></line><line x1="539.3333740234375" y1="210" x2="884.5000839233398" y2="75.59375" stroke="#D8D0C0" stroke-width="1.5"></line><line x1="539.3333740234375" y1="210" x2="884.5000457763672" y2="319.19793701171875" stroke="#D8D0C0" stroke-width="1.5"></line><line x1="539.3333740234375" y1="210" x2="539.3333358764648" y2="369.59375" stroke="#D8D0C0" stroke-width="1.5"></line><line x1="539.3333740234375" y1="210" x2="194.15625" y2="319.19793701171875" stroke="#D8D0C0" stroke-width="1.5"></line></svg>
+
+      <!-- Center -->
+      <div class="mm-center-node" id="mm-c" style="left:50%;top:50%;">LATIN<br>AMERICAN<br>FÚTBOL</div>
+
+      <!-- 6 outer nodes -->
+      <div class="mm-node-abs hi" id="mm-1" style="left:18%;top:18%;">Origins of Soccer<span class="ntag">Late 1800s · British</span></div>
+      <div class="mm-node-abs hi" id="mm-2" style="left:50%;top:8%;">History of Clubs<span class="ntag">Boca · River · Flamengo</span></div>
+      <div class="mm-node-abs" id="mm-3" style="left:82%;top:18%;">Big Events<span class="ntag">World Cup · Copa Lib.</span></div>
+      <div class="mm-node-abs" id="mm-4" style="left:82%;top:76%;">Language &amp; Symbols<span class="ntag">Trapos · Tifo · Terms</span></div>
+      <div class="mm-node-abs" id="mm-5" style="left:50%;top:88%;">Ways of Cheering<span class="ntag">Drums · Flares · Chants</span></div>
+      <div class="mm-node-abs" id="mm-6" style="left:18%;top:76%;">Rituals<span class="ntag">Pre · During · Post</span></div>
+    </div>
+
+    <div class="mm-bottom-row">
+      <div class="mm-bottom-node">Symbols &amp; Icons<span class="ntag">Crests · Colours · Flags</span></div>
+      <div class="mm-bottom-node hi">Soccer as Identity<span class="ntag">"Secular Religion"</span></div>
+      <div class="mm-bottom-node hi">Class &amp; Community<span class="ntag">Working · Upper · Immigrant</span></div>
+      <div class="mm-bottom-node">Postgame Culture<span class="ntag">Celebration · Grief</span></div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ════════════════ SECTION 2 — ORIGINS ════════════════ -->
+<div class="section">
+  <div class="sec-label">02</div>
+  <div class="sec-title">Origins &amp; History of Soccer in Latin America</div>
+
+  <p>Soccer arrived in Latin America in the <strong>late 1800s</strong>, carried by British expatriates employed in railroad construction and port operations. <cite>(Wikipedia, Football in South America)</cite> The first Latin American football club — the Buenos Aires Football Club — was established on <strong>May 9, 1867</strong>, organized by British immigrants Thomas and James Hogg. Though it did not last, it paved the way for clubs like River Plate (1901) and Boca Juniors (1905).</p>
+
+  <p>The sport initially belonged to affluent Europeans but spread rapidly across class lines due to its <strong>low barrier to entry</strong>. By the 1930s it had become a genuine <strong>cultural phenomenon</strong> tied to national identity. Brazilian scholars came to describe it as their country's "secular religion." Argentina developed <em>la nuestra</em>, Brazil <em>futebol arte</em>, and Uruguay <em>garra charrúa</em> — playing philosophies reflecting each nation's distinct history. <cite>(Nadel, Fútbol!, 2014)</cite></p>
+
+  <div class="callout">
+    <strong>Key insight for design:</strong> Latin American soccer is not just a sport — it is a vehicle for national identity, class expression, and cross-cultural belonging. This makes it qualitatively different from the North American hockey fan experience, where sport and national identity are more loosely linked.
+  </div>
+
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-year">1867</div>
+      <div class="tl-name">First Latin American Football Club</div>
+      <div class="tl-body">Buenos Aires Football Club founded by British immigrants. First organized match on Argentine soil. <cite>(Wikipedia)</cite></div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">1893</div>
+      <div class="tl-name">Argentina's First Official League</div>
+      <div class="tl-body">Earliest formal organized competition in South America, establishing the foundation for professional football. <cite>(Academia.edu)</cite></div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">1901–1905</div>
+      <div class="tl-name">River Plate &amp; Boca Juniors Founded</div>
+      <div class="tl-body">Both clubs emerge from the same La Boca neighbourhood, initially sharing the same working-class Italian immigrant community.</div>
+    </div>
+    <div class="tl-item gold">
+      <div class="tl-year">1904</div>
+      <div class="tl-name">FIFA Founded in Paris</div>
+      <div class="tl-body">The global governing body for football is established. Costa Rica joins 1927; Mexico 1929. <cite>(Wikipedia)</cite></div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">1916</div>
+      <div class="tl-name">First Copa América</div>
+      <div class="tl-body">South America organizes the world's first continental championship — predating the FIFA World Cup by 14 years.</div>
+    </div>
+    <div class="tl-item gold">
+      <div class="tl-year">1930</div>
+      <div class="tl-name">First FIFA World Cup — Montevideo, Uruguay</div>
+      <div class="tl-body">Uruguay hosts and wins the inaugural tournament. South American leaders were two generations ahead of Europe in recognizing football's political and cultural potential. <cite>(Toynbee Prize Foundation, 2025)</cite></div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">1950</div>
+      <div class="tl-name">The Maracanazo — Brazil vs. Uruguay</div>
+      <div class="tl-body">Brazil loses the World Cup final before ~200,000 spectators — still the largest crowd in World Cup history. Treated as national trauma in Brazil for generations. <cite>(Nadel, Fútbol!)</cite></div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">1970</div>
+      <div class="tl-name">Brazil's Third World Cup — Pelé's Peak</div>
+      <div class="tl-body">Brazil's 4–1 final over Italy is widely regarded as the apex of jogo bonito. Brazil permanently retains the Jules Rimet Trophy after a third win.</div>
+    </div>
+    <div class="tl-item gold">
+      <div class="tl-year">1986</div>
+      <div class="tl-name">Maradona — "Hand of God" &amp; "Goal of the Century"</div>
+      <div class="tl-body">In a single quarterfinal against England, Maradona scores the most controversial and the most celebrated goals in World Cup history. Argentina wins the tournament.</div>
+    </div>
+    <div class="tl-item gold">
+      <div class="tl-year">2022</div>
+      <div class="tl-name">Argentina's Third World Cup — Messi Era</div>
+      <div class="tl-body">Lionel Messi wins his first World Cup after a legendary career. Buenos Aires celebrations triggered the largest public gathering in Argentine history.</div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ════════════════ SECTION 3 — CLUBS ════════════════ -->
+<div class="section">
+  <div class="sec-label">03</div>
+  <div class="sec-title">Origins &amp; History of Soccer Clubs — Visual Taxonomy</div>
+
+  <p>Latin American clubs are not merely sports organizations — they are cultural institutions tied to class, neighbourhood, and ethnic identity. The founding stories encode the social tensions of their eras. The taxonomy below maps the key clubs, their origins, and their cultural significance.</p>
+
+  <div class="tax-wrap">
+    <div class="tax-head">
+      <div>Club</div>
+      <div class="col-a">Origin &amp; Class Identity</div>
+      <div class="col-b">Cultural Significance</div>
+    </div>
+    <div class="tax-row">
+      <div class="tax-label"><span class="cat">Argentina · 1905</span>Boca Juniors</div>
+      <div class="tax-cell">Founded by five Italian immigrants in working-class La Boca docklands, Buenos Aires. Colours taken from the Swedish flag of ship <em>Drottning Sophia</em> (1907) — blue and gold. Represents Argentina's working class and immigrant communities. <cite>(Football Heritage; Britannica)</cite></div>
+      <div class="tax-cell">Known as "Xeneizes" (Genoese). La Bombonera stadium seats 49,000. Fans are "La Doce" (The Twelfth Player). 6× Copa Libertadores winners. Diego Maradona began and ended his career here. <cite>(Britannica; Wikipedia)</cite></div>
+    </div>
+    <div class="tax-row">
+      <div class="tax-label"><span class="cat">Argentina · 1901</span>River Plate</div>
+      <div class="tax-cell">Also founded in La Boca, but moved north to affluent Núñez district in 1923/25. White shirt with diagonal red sash inspired by the Genoese flag. Came to represent Buenos Aires' middle and upper classes — "Los Millonarios." <cite>(Wikipedia; Football Heritage)</cite></div>
+      <div class="tax-cell">El Monumental stadium capacity ~84,000 — largest in South America. Rivals call fans "las gallinas" (chickens). 36 domestic titles; 2 Copa Libertadores. The Superclásico vs. Boca is rated the world's #1 sporting event to attend. <cite>(Wikipedia, Superclásico)</cite></div>
+    </div>
+    <div class="tax-row">
+      <div class="tax-label"><span class="cat">Brazil · 1895</span>Flamengo</div>
+      <div class="tax-cell">Founded in Rio de Janeiro, initially as a rowing club. Red and black horizontal stripes. Grew to represent Brazil's popular class. Largest club fanbase in South America — over 45 million fans claimed.</div>
+      <div class="tax-cell">Known as "Mengão" and "O Mais Querido" (The Most Beloved). Legendary players include Zico and Ronaldinho. 2019 Copa Libertadores win sparked mass celebrations in Rio. Top of FIFA's 2023 licensed apparel sales among non-European clubs.</div>
+    </div>
+    <div class="tax-row">
+      <div class="tax-label"><span class="cat">Brazil · 1912</span>Santos FC</div>
+      <div class="tax-cell">Port city club from Santos, São Paulo state. Achieved global fame through Pelé, who played 1956–1974 — transforming it into an internationally recognized brand decades before modern football commercialization.</div>
+      <div class="tax-cell">Santos toured the world in the 1960s–70s as de facto ambassadors of Brazilian football. Their style — <em>jogo bonito</em> (the beautiful game) — became synonymous with Brazilian football identity and influenced generations of players globally.</div>
+    </div>
+    <div class="tax-row">
+      <div class="tax-label"><span class="cat">Argentina · Derby</span>The Superclásico</div>
+      <div class="tax-cell">Boca Juniors vs. River Plate. The term "Clásico" as a word for derby originated with this match and was later exported to Spain and Mexico. Together the clubs command over 70% of all Argentine football fans. <cite>(Wikipedia, Superclásico)</cite></div>
+      <div class="tax-cell">The Observer (UK) ranked attending it #1 on "50 Sporting Things You Must Do Before You Die" (2004). FourFourTwo named it "biggest derby in the world" (2016). Encapsulates class, identity, and neighbourhood rivalry in one fixture. <cite>(Wikipedia)</cite></div>
+    </div>
+  </div>
+
+  <div class="club-grid">
+    <div class="club-card">
+      <div class="club-color-bar" style="background:linear-gradient(90deg,#1A3A8C 60%,#F5C518 60%);"></div>
+      <div class="club-body">
+        <div class="club-name">Boca Juniors</div>
+        <div class="club-nick">Los Xeneizes &nbsp;·&nbsp; La Doce</div>
+        <div class="club-facts">
+          <span><strong>Founded:</strong> 1905 · Buenos Aires, Argentina</span>
+          <span><strong>Colours:</strong> Blue &amp; Gold (from Swedish flag)</span>
+          <span><strong>Stadium:</strong> La Bombonera — 49,000 capacity</span>
+          <span><strong>Trophies:</strong> 33 domestic league · 6 Copa Libertadores</span>
+        </div>
+        <span class="badge" style="background:#1A3A8C;">Working Class / Immigrant</span>
+      </div>
+    </div>
+    <div class="club-card">
+      <div class="club-color-bar" style="background:linear-gradient(90deg,#e8e8e8 50%,#C0392B 50%);"></div>
+      <div class="club-body">
+        <div class="club-name">River Plate</div>
+        <div class="club-nick">Los Millonarios &nbsp;·&nbsp; Las Gallinas</div>
+        <div class="club-facts">
+          <span><strong>Founded:</strong> 1901 · Buenos Aires, Argentina</span>
+          <span><strong>Colours:</strong> White with diagonal red sash</span>
+          <span><strong>Stadium:</strong> El Monumental — 84,000 capacity</span>
+          <span><strong>Trophies:</strong> 36 domestic league · 2 Copa Libertadores</span>
+        </div>
+        <span class="badge" style="background:#8B0000;">Upper / Middle Class</span>
+      </div>
+    </div>
+    <div class="club-card">
+      <div class="club-color-bar" style="background:linear-gradient(90deg,#C0392B 50%,#1A1A18 50%);"></div>
+      <div class="club-body">
+        <div class="club-name">Flamengo</div>
+        <div class="club-nick">Mengão &nbsp;·&nbsp; O Mais Querido</div>
+        <div class="club-facts">
+          <span><strong>Founded:</strong> 1895 · Rio de Janeiro, Brazil</span>
+          <span><strong>Colours:</strong> Red &amp; Black horizontal stripes</span>
+          <span><strong>Stadium:</strong> Maracanã (shared) — 78,000</span>
+          <span><strong>Fanbase:</strong> 45M+ — largest in South America</span>
+        </div>
+        <span class="badge" style="background:#C0392B;">Popular / National</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ════════════════ SECTION 4 — RITUALS ════════════════ -->
+<div class="section">
+  <div class="sec-label">04</div>
+  <div class="sec-title">Rituals Before, During &amp; After Games</div>
+
+  <p>Latin American soccer match rituals are deeply ceremonial — emotionally synchronized collective experiences beginning hours before kickoff and extending well after the final whistle. Research published in <em>PNAS</em> (2025) used wearable ECG sensors to measure fan emotional synchrony, finding that <strong>pregame Rua de Fogo produced higher collective emotional synchrony than any moment during the actual game</strong>. <cite>(PNAS, "Route of Fire," 2025)</cite></p>
+
+  <div class="ritual-grid">
+    <div class="ritual-card pre">
+      <div class="ritual-phase">Pre-Game · Hours Before</div>
+      <div class="ritual-title">Rua de Fogo — "Street of Fire" (Brazil)</div>
+      <div class="ritual-body">Fan clubs (torcidas organizadas) line the avenue outside the stadium to await the team bus. When it arrives, thousands simultaneously light flares, smoke bombs, and fireworks while waving flags and chanting. Scientifically documented as the peak moment of emotional synchrony in the entire match-day experience. <cite>(PNAS, 2025)</cite></div>
+    </div>
+    <div class="ritual-card pre">
+      <div class="ritual-phase">Pre-Game · Preparation</div>
+      <div class="ritual-title">Jersey &amp; Colours Ritual</div>
+      <div class="ritual-body">Wearing the team jersey is a statement of identity, not simply fan gear. In Latin American communities, wearing the jersey to work or school after a win is a widely documented form of cultural pride expression — especially within diaspora communities. <cite>(Colorado Rapids Youth Soccer Club, 2024)</cite></div>
+    </div>
+    <div class="ritual-card dur">
+      <div class="ritual-phase">During Match · In Stadium</div>
+      <div class="ritual-title">Barra Brava / Torcida Organizada</div>
+      <div class="ritual-body">Organized supporter groups lead continuous coordinated cheering from designated terrace sections. They coordinate chants with bass drums and trumpets, deploy giant tifo banners and flag displays (trapos), use smoke bombs and pyrotechnics, and remain standing the entire 90 minutes. <cite>(Betculator, Barras Bravas; Wikipedia)</cite></div>
+    </div>
+    <div class="ritual-card dur">
+      <div class="ritual-phase">During Match · Pan-Latin America</div>
+      <div class="ritual-title">Synchronized Jumping &amp; Chanting</div>
+      <div class="ritual-body">Entire sections of the crowd jump in synchrony while chanting — creating physical rhythm that bonds strangers. The volume and physicality of crowd engagement has no direct equivalent in North American hockey culture, where PA systems and organ music mediate most atmosphere. <cite>(Brazilian-football.com, 2024)</cite></div>
+    </div>
+    <div class="ritual-card gen">
+      <div class="ritual-phase">Post-Game · Victory</div>
+      <div class="ritual-title">Street Celebrations — "El Aguante"</div>
+      <div class="ritual-body">Major victories trigger spontaneous mass street celebrations. Copa Libertadores wins and World Cup results spill into city centres. "El aguante" (endurance / resistance) is a concept of masculine fan loyalty — standing through defeats defines a true supporter as much as celebrating victories.</div>
+    </div>
+    <div class="ritual-card post">
+      <div class="ritual-phase">Post-Game · Defeat</div>
+      <div class="ritual-title">Collective Grief — "La Tristeza"</div>
+      <div class="ritual-body">Losses — especially in key derbies or World Cup eliminations — are treated with a gravity comparable to public mourning. Brazil's 1950 World Cup final loss (the "Maracanazo") was a generational trauma still referenced today, 75 years later. This emotional depth has no easy parallel in Calgary hockey culture.</div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ════════════════ SECTION 5 — CHEERING ════════════════ -->
+<div class="section">
+  <div class="sec-label">05</div>
+  <div class="sec-title">Ways of Cheering — Bubble Chart</div>
+
+  <p>Latin American stadium atmosphere is driven by <strong>sound, movement, and visual spectacle</strong> working simultaneously. Chanting is <em>continuous</em> rather than reactive — barras lead coordinated songs for the full 90 minutes, not just when their team scores. Bubble size below reflects cultural weight and prevalence.</p>
+
+  <div class="bubble-wrap">
+    <div class="bubble-row">
+      <div class="bubble" style="width:150px;height:150px;background:#2D6A4F;font-size:14px;">Chanting<br><span style="font-size:11px;opacity:0.8;">Continuous · 90 min</span></div>
+      <div class="bubble" style="width:118px;height:118px;background:#C9A84C;font-size:13px;">Drums &amp;<br>Trumpets</div>
+      <div class="bubble" style="width:128px;height:128px;background:#1A4A8C;font-size:13px;">Tifo / Flag<br>Displays</div>
+      <div class="bubble" style="width:88px;height:88px;background:#6B3A8C;font-size:12px;">Flares &amp;<br>Smoke</div>
+      <div class="bubble" style="width:108px;height:108px;background:#8B2020;font-size:12px;">Synchronized<br>Jumping</div>
+      <div class="bubble" style="width:78px;height:78px;background:#3A7A5A;font-size:11px;">Trapos<br><span style="font-size:9px;">(Long Flags)</span></div>
+      <div class="bubble" style="width:66px;height:66px;background:#7A6A3A;font-size:11px;">Fireworks</div>
+      <div class="bubble" style="width:58px;height:58px;background:#3A5A7A;font-size:10px;">Clapping<br>Rhythms</div>
+      <div class="bubble" style="width:50px;height:50px;background:#5A3A3A;font-size:9px;">Verbal<br>Taunts</div>
+    </div>
+  </div>
+
+  <div class="callout">
+    <strong>Example chant — Argentina:</strong> "Vamos, vamos, Argentina. Vamos, vamos a ganar. Esta barra quilombera, no te deja, no te deja de alentar." (Let's go Argentina, let's go to win. These rowdy fans never stop pushing you on.) Argentine chant compositions are so widely respected they are adopted by clubs across the continent. <cite>(NPR, World Cup Chants, 2010)</cite>
+  </div>
+
+  <p>Unlike North American hockey arenas where organ music and PA announcements drive atmosphere, <strong>Latin American stadium sound is entirely fan-generated</strong>. The music includes adapted popular songs (Guantanamera, El Rey), original club compositions, and improvisational call-and-response sequences backed by live percussion. <cite>(Remezcla, 2025)</cite></p>
+</div>
+
+
+<!-- ════════════════ SECTION 6 — LANGUAGE ════════════════ -->
+<div class="section">
+  <div class="sec-label">06</div>
+  <div class="sec-title">Language &amp; Communication</div>
+
+  <p>Latin American soccer has generated a rich specialized vocabulary that operates simultaneously as sporting terminology, cultural identity marker, and class signifier. Understanding this language is key to understanding how fans communicate identity through the sport.</p>
+
+  <table class="lang-table">
+    <thead>
+      <tr>
+        <th style="width:160px;">Term</th>
+        <th style="width:220px;">Translation</th>
+        <th>Cultural Context</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="term">Fútbol</td>
+        <td class="trans">Football / Soccer</td>
+        <td class="ctx">The universal term across Latin America. Using "soccer" marks someone as North American. The word itself signals cultural belonging vs. outsider status.</td>
+      </tr>
+      <tr>
+        <td class="term">Barra Brava</td>
+        <td class="trans">"Fierce Gang" — organized fan group</td>
+        <td class="ctx">Argentina-origin term for hyper-organized supporter groups that lead stadium atmosphere. Originated 1920s; spread across Latin America. Equivalent to British "hooligans" or Italian "ultras" but with distinct cultural function. <cite>(Wikipedia, Barra Brava)</cite></td>
+      </tr>
+      <tr>
+        <td class="term">Torcida Organizada</td>
+        <td class="trans">Organized supporters' group (Brazil)</td>
+        <td class="ctx">Brazil's equivalent of the barra brava. "Torcida" from "torcer" (to twist/to cheer) — the physical act of the body while supporting. Torcidas produce tifo displays and coordinate the Rua de Fogo ritual. <cite>(Brazilian-football.com)</cite></td>
+      </tr>
+      <tr>
+        <td class="term">Trapos</td>
+        <td class="trans">"Rags" — giant strip flags</td>
+        <td class="ctx">In Argentine slang, strip flags deployed from the top to the bottom of a terrace. Each barra's trapos function like battle standards — symbols of the group's identity and territorial claim within the stadium. <cite>(Wikipedia, Barra Brava)</cite></td>
+      </tr>
+      <tr>
+        <td class="term">Tifo</td>
+        <td class="trans">Choreographed banner display</td>
+        <td class="ctx">Large coordinated fan banners depicting players, crests, or messages. Requires weeks of planning and hundreds of participants. The visual centrepiece of any major match. Common across Brazil and Argentina. <cite>(Footballerlegends.com)</cite></td>
+      </tr>
+      <tr>
+        <td class="term">El Aguante</td>
+        <td class="trans">"The Endurance" / Resistance</td>
+        <td class="ctx">Core concept of Argentine fan identity — standing by your club through difficulty and defeat as much as victory. Performing aguante is the mark of true loyalty. Closely tied to working-class masculine identity. <cite>(LatinAmericanPost.com)</cite></td>
+      </tr>
+      <tr>
+        <td class="term">La Doce</td>
+        <td class="trans">"The Twelfth" — Boca fans</td>
+        <td class="ctx">Boca Juniors fans refer to themselves as the twelfth player on the field, acknowledging the crowd's active role in match outcomes. Appears on flags, kits, and merchandise.</td>
+      </tr>
+      <tr>
+        <td class="term">Superclásico</td>
+        <td class="trans">Super Derby (Boca vs. River)</td>
+        <td class="ctx">The term "Clásico" as a word for derby originated with this match and was exported to Spain (El Clásico) and Mexico. Arguably the world's most culturally significant sporting fixture. <cite>(Wikipedia, Superclásico)</cite></td>
+      </tr>
+      <tr>
+        <td class="term">Xeneizes</td>
+        <td class="trans">Genoese — Boca Juniors nickname</td>
+        <td class="ctx">From "zenéixi" in Ligurian dialect. Reflects Italian immigrant founders of Boca Juniors. Demonstrates how club identities are genealogical as much as geographic. <cite>(Buenos Aires Herald, 2023)</cite></td>
+      </tr>
+      <tr>
+        <td class="term">Jogo Bonito</td>
+        <td class="trans">"The Beautiful Game" (Brazil)</td>
+        <td class="ctx">Brazil's self-described playing philosophy — prioritizing flair, creativity, and individual expression. Coined in reference to the Pelé/Santos era and became a global brand for Brazilian football identity. No direct equivalent in hockey culture.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+
+<!-- ════════════════ SECTION 7 — SYMBOLS ════════════════ -->
+<div class="section">
+  <div class="sec-label">07</div>
+  <div class="sec-title">Symbols &amp; Iconic Elements from Club Culture</div>
+
+  <p>Latin American club symbols carry <strong>genealogical and class-encoded meanings</strong> inseparable from their visual form. Unlike corporate sports branding in North America (designed for market appeal), Latin American club crests evolved organically from founding stories, immigrant heritage, and neighbourhood identity.</p>
+
+  <div class="tax-wrap">
+    <div class="tax-head">
+      <div>Symbol</div>
+      <div class="col-a">Visual Description</div>
+      <div class="col-b">Meaning &amp; Origin</div>
+    </div>
+    <div class="tax-row">
+      <div class="tax-label"><span class="cat">Boca Juniors</span>Blue &amp; Gold Colours</div>
+      <div class="tax-cell">Horizontal blue-yellow-blue triband. Variants include quartered flags, blue flags with yellow stars, and "La Doce" numbered flags.</div>
+      <div class="tax-cell">Colours taken from the Swedish flag of ship <em>Drottning Sophia</em> passing Buenos Aires harbour, 1907. Each star on the crest represents a championship — a continuously evolving visual record of the club's history. <cite>(FOTW; Football Heritage)</cite></div>
+    </div>
+    <div class="tax-row">
+      <div class="tax-label"><span class="cat">River Plate</span>Red Sash / Lion Crest</div>
+      <div class="tax-cell">White shirt with diagonal red sash. Lion crest adopted 1985 after the club sought to replace the "gallinas" (chicken) mockery with a more powerful symbol.</div>
+      <div class="tax-cell">Sash inspired by the flag of Genoa. Lion chosen through a national design competition. Goals were explicitly cultural and reputational — eradicating a rival's mockery through visual rebranding. <cite>(Wikipedia, River Plate)</cite></div>
+    </div>
+    <div class="tax-row">
+      <div class="tax-label"><span class="cat">Stadium</span>La Bombonera</div>
+      <div class="tax-cell">Asymmetric arena — curving steeply banked stands on three sides and one underdeveloped flat stand, creating an unusual acoustic and visual environment.</div>
+      <div class="tax-cell">"The Chocolate Box" — named for its shape. Creates an extreme acoustic effect when full: the entire stadium shakes with fan movement. Considered one of the most intimidating venues in world football. <cite>(Britannica)</cite></div>
+    </div>
+    <div class="tax-row">
+      <div class="tax-label"><span class="cat">National Icons</span>Maradona / Pelé</div>
+      <div class="tax-cell">Images of Maradona and Pelé appear on murals, flags, club merchandise, and are invoked in chants decades after their careers ended.</div>
+      <div class="tax-cell">One fifth of Latin American fans identify as "Guardians" — fans who see themselves as protectors of football's history and legends. Maradona and Pelé function as near-mythological figures transcending club loyalty. <cite>(Havas Sports &amp; Entertainment)</cite></div>
+    </div>
+    <div class="tax-row">
+      <div class="tax-label"><span class="cat">Ritual Object</span>Flares / Smoke Bombs</div>
+      <div class="tax-cell">Red, green, blue smoke creating visual atmosphere. Flares often carried into stadiums by barras bravas — sometimes illegally.</div>
+      <div class="tax-cell">Pyrotechnics function as a visual signal of intensity — marking the highest-stakes moments (team bus arrival, kickoff, goals). The sensory-rich environment they create is documented as the peak emotional synchrony trigger in fan research. <cite>(PNAS, 2025)</cite></div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ════════════════ SECTION 8 — BIG EVENTS ════════════════ -->
+<div class="section">
+  <div class="sec-label">08</div>
+  <div class="sec-title">History &amp; Big Events of Soccer</div>
+
+  <p>Latin American soccer has produced some of the most culturally significant moments in global sports history. These events are not merely athletic milestones — they are <strong>collective memory anchors</strong> that entire generations define themselves around. Understanding them is essential for any design targeting a Latin American audience.</p>
+
+  <div class="events-grid">
+    <div class="event-card">
+      <div class="event-year">1930</div>
+      <div class="event-name">First FIFA World Cup — Montevideo, Uruguay</div>
+      <div class="event-body">Uruguay hosts and wins the inaugural tournament. South America stages and wins the first World Cup, establishing immediate dominance over the sport's highest prize. CONMEBOL founded on the momentum of this event. <cite>(Wikipedia; Toynbee Prize Foundation)</cite></div>
+    </div>
+    <div class="event-card">
+      <div class="event-year">1950</div>
+      <div class="event-name">The Maracanazo — Brazil vs. Uruguay</div>
+      <div class="event-body">Brazil loses the World Cup final to Uruguay 2–1 at the Maracanã before approximately 200,000 spectators — still the largest crowd in World Cup history. Treated as generational trauma in Brazil. Still referenced 75 years later as "O Fantasma do 50." <cite>(NPR; Nadel)</cite></div>
+    </div>
+    <div class="event-card">
+      <div class="event-year">1970</div>
+      <div class="event-name">Brazil's Third World Cup Title — Mexico</div>
+      <div class="event-body">Pelé leads Brazil to a third World Cup with a 4–1 final over Italy, widely regarded as the greatest World Cup team in history. Brazil permanently retains the Jules Rimet Trophy. The term <em>jogo bonito</em> becomes a global brand for Brazilian identity.</div>
+    </div>
+    <div class="event-card">
+      <div class="event-year">1986</div>
+      <div class="event-name">Maradona — "Hand of God" &amp; "Goal of the Century"</div>
+      <div class="event-body">In a single quarterfinal against England at Mexico '86, Maradona scores the most controversial and the most celebrated goals in history. The "Goal of the Century" was voted as such by FIFA in 2002. Argentina wins the tournament. <cite>(FIFA)</cite></div>
+    </div>
+    <div class="event-card">
+      <div class="event-year">1960–present</div>
+      <div class="event-name">Copa Libertadores</div>
+      <div class="event-body">South America's premier club competition. The 2018 Boca vs. River final — the "Superfinal" — was played in Madrid after fan violence forced the match from Buenos Aires. Flamengo's 2019 win sparked Rio-wide celebrations. <cite>(Wikipedia; broadly documented)</cite></div>
+    </div>
+    <div class="event-card">
+      <div class="event-year">2004</div>
+      <div class="event-name">Superclásico Ranked #1 Sporting Event in the World</div>
+      <div class="event-body">The Observer (UK) places attending Boca vs. River at the top of "50 Sporting Things You Must Do Before You Die," calling it "the Old Firm game looks like a primary school kick-about." FourFourTwo agrees: "biggest derby in the world" (2016). <cite>(Wikipedia)</cite></div>
+    </div>
+    <div class="event-card">
+      <div class="event-year">1916–present</div>
+      <div class="event-name">Copa América — World's Oldest International Tournament</div>
+      <div class="event-body">Predates the FIFA World Cup by 14 years. The 2016 Centenario edition held in the USA drew 82,000+ to the all-South American final — a tournament record, demonstrating Latin American soccer's reach well beyond the continent. <cite>(Colorado Rapids, 2024)</cite></div>
+    </div>
+    <div class="event-card">
+      <div class="event-year">2022</div>
+      <div class="event-name">Argentina's Third World Cup — Messi's Moment</div>
+      <div class="event-body">Lionel Messi finally wins his first World Cup in Qatar after a legendary career. The celebrations in Buenos Aires produced the largest public gathering in Argentine history. The team's victory bus parade was abandoned for safety reasons. <cite>(Widely documented)</cite></div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ════════════════ SYNTHESIS ════════════════ -->
+<div class="section">
+  <div class="sec-label">Synthesis</div>
+  <div class="sec-title">Design Opportunity — Key Tensions &amp; Connections</div>
+
+  <p>Based on this background research, several clear <strong>cultural tensions and connection points</strong> emerge between Calgarian hockey culture and Latin American soccer culture. These are the raw material for design intervention.</p>
+
+  <div class="tax-wrap">
+    <div class="tax-head">
+      <div>Dimension</div>
+      <div class="col-a">Calgary / Hockey Culture</div>
+      <div class="col-b">Latin American Soccer Culture</div>
+    </div>
+    <div class="tax-row">
+      <div class="tax-label"><span class="cat">Identity</span>Sport &amp; Self</div>
+      <div class="tax-cell">Hockey is a source of Canadian pride and regional identity but is one of many cultural markers. Most Calgarians do not primarily define themselves through hockey.</div>
+      <div class="tax-cell">Soccer functions as a "secular religion." A third of Latin American fans engage through pride — deep satisfaction with their team's achievements. Soccer is how many Latin Americans define themselves. <cite>(Havas SE)</cite></div>
+    </div>
+    <div class="tax-row">
+      <div class="tax-label"><span class="cat">Atmosphere</span>Stadium Experience</div>
+      <div class="tax-cell">Scotiabank Saddledome: organ music, PA-driven chants, structured commercial breaks, seated audience. Atmosphere is largely passive and PA-mediated.</div>
+      <div class="tax-cell">La Bombonera / Maracanã: fan-generated sound, continuous chanting for 90 minutes, synchronized jumping, flares, 200+ person tifo displays. The crowd IS the atmosphere.</div>
+    </div>
+    <div class="tax-row">
+      <div class="tax-label"><span class="cat">Ritual</span>Pregame</div>
+      <div class="tax-cell">Tailgate culture, bar watching, jersey wearing. Largely social and food/drink centred. Rituals are informal and individualized.</div>
+      <div class="tax-cell">Rua de Fogo: organized fan club processions, flare lighting, collective chanting to greet the team bus. Scientifically documented as the peak emotional synchrony moment of the entire match day. <cite>(PNAS, 2025)</cite></div>
+    </div>
+    <div class="tax-row">
+      <div class="tax-label"><span class="cat">Club Origins</span>Class &amp; Heritage</div>
+      <div class="tax-cell">NHL teams are corporate franchises. Calgary Flames is an expansion team (1980). Fan identity is civic and regional, not class-based or genealogical.</div>
+      <div class="tax-cell">Clubs encode immigrant heritage, neighbourhood identity, and class position. Boca Juniors = Italian working class. River Plate = upper class. These meanings persist 120 years later.</div>
+    </div>
+    <div class="tax-row">
+      <div class="tax-label"><span class="cat">Shared</span>Connection Points</div>
+      <div class="tax-cell tax-highlight" style="grid-column:span 2;border-right:none;">Both cultures share: fierce local loyalty, wearing colours as identity, collective gathering around the game, hero worship of legendary players (Maradona / Gretzky), and the idea that the crowd actively participates in match outcomes. These are the entry points for cross-cultural design.</div>
+    </div>
+  </div>
+
+  <div class="callout">
+    <strong>Proposed design direction (for group discussion):</strong> An advertising campaign targeting Latin American soccer fans around Calgary's Scotiabank Saddledome could focus on the <em>intensity of belonging</em> — translating the concept of "el aguante" (endurance, collective loyalty) into hockey language. Rather than explaining hockey rules or promoting the sport mechanically, the campaign could speak to the emotional experience of being part of something bigger than yourself — a feeling both cultures understand, expressed in radically different forms.
+  </div>
+</div>
+
+
+<!-- ════════════════ REFERENCES ════════════════ -->
+<div class="references">
+  <div class="ref-title">References (APA Format)</div>
+
+  <div class="ref-item">Brown, M. (2023). <em>Sports in South America</em>. Yale University Press. As cited in: Toynbee Prize Foundation. (2025). The history of modern sports in South America: An interview with Matthew Brown. <a href="https://toynbeeprize.org/posts/the-history-of-modern-sports-in-south-america-an-interview-with-matthew-brown/" target="_blank">https://toynbeeprize.org</a></div>
+
+  <div class="ref-item">Britannica. (2011, updated). Boca Juniors. <em>Encyclopaedia Britannica</em>. <a href="https://www.britannica.com/topic/Boca-Juniors" target="_blank">https://www.britannica.com/topic/Boca-Juniors</a></div>
+
+  <div class="ref-item">Buenos Aires Herald. (2023, August 19). Your guide to the nicknames of Argentina's 10 most popular football clubs. <a href="https://buenosairesherald.com/sports/football/argentina/your-guide-to-the-nicknames-of-argentinas-10-most-popular-football-clubs" target="_blank">https://buenosairesherald.com</a></div>
+
+  <div class="ref-item">Colorado Rapids Youth Soccer Club. (2024, August 7). The cultural significance of soccer in the Latino community. <a href="https://rapidsyouthsoccer.org/news/community-news/the-cultural-significance-of-soccer-in-the-latino-community/" target="_blank">https://rapidsyouthsoccer.org</a></div>
+
+  <div class="ref-item">European Sponsorship Association / Havas Sports &amp; Entertainment. (n.d.). For the love of the game: Football fans in Latin America deciphered. <a href="https://sponsorship.org/for-the-love-of-the-game-football-fans-in-latin-america-deciphered/" target="_blank">https://sponsorship.org</a></div>
+
+  <div class="ref-item">Football Heritage. (n.d.). La guerra eterna — Boca Juniors vs. River Plate. <a href="https://www.footballheritage.co.uk/la-guerra-eterna" target="_blank">https://www.footballheritage.co.uk</a></div>
+
+  <div class="ref-item">Football History. (n.d.). Club Atlético Boca Juniors. <a href="https://www.footballhistory.org/club/boca-juniors.html" target="_blank">https://www.footballhistory.org</a></div>
+
+  <div class="ref-item">Footballer Legends. (2025, February 9). Soccer fan culture: Examining global soccer fandom and thriving fan communities. <a href="https://www.footballerlegends.com/articles/soccer-fan-culture-global-fandom/" target="_blank">https://www.footballerlegends.com</a></div>
+
+  <div class="ref-item">Latin American Post. (2025, September 3). Why Latin America's stadium hate can't be fixed from the bleachers. <a href="https://latinamericanpost.com/sports/why-latin-americas-stadium-hate-cant-be-fixed-from-the-bleachers/" target="_blank">https://latinamericanpost.com</a></div>
+
+  <div class="ref-item">Nadel, J. (2014). <em>Fútbol!: Why soccer matters in Latin America</em>. University Press of Florida. As cited in: The Kojo Nnamdi Show. (2014, May 28). <a href="https://thekojonnamdishow.org/shows/2014-05-28/futbol-soccer-history-and-politics-latin-america/" target="_blank">https://thekojonnamdishow.org</a></div>
+
+  <div class="ref-item">NPR. (2010, July 6). World Cup chants: Cheer them on in their language. <em>Show Me Your Cleats!</em> <a href="https://www.npr.org/sections/showmeyourcleats/2010/07/06/128335191/world-cup-chants-cheer-them-on-in-their-language" target="_blank">https://www.npr.org</a></div>
+
+  <div class="ref-item">PNAS. (2025, June 9). Route of fire: Pregame rituals and emotional synchrony among Brazilian football fans. <em>Proceedings of the National Academy of Sciences</em>. <a href="https://www.pnas.org/doi/10.1073/pnas.2422779122" target="_blank">https://www.pnas.org</a></div>
+
+  <div class="ref-item">Remezcla. (2025, April 21). 10 songs that hype up fans during fútbol games. <a href="https://remezcla.com/lists/music/10-songs-that-hype-up-fans-during-futbol-games/" target="_blank">https://remezcla.com</a></div>
+
+  <div class="ref-item">Sites.Duke.edu. (2015, February 6). The role of soccer in Latin American culture. <em>Soccer Politics / The Politics of Football</em>. <a href="https://sites.duke.edu/wcwp/2015/02/06/the-role-of-soccer-in-latin-american-culture/" target="_blank">https://sites.duke.edu</a></div>
+
+  <div class="ref-item">Wikipedia. (2025). Barra brava. <a href="https://en.wikipedia.org/wiki/Barra_brava" target="_blank">https://en.wikipedia.org/wiki/Barra_brava</a></div>
+
+  <div class="ref-item">Wikipedia. (2025). Club Atlético River Plate. <a href="https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_River_Plate" target="_blank">https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_River_Plate</a></div>
+
+  <div class="ref-item">Wikipedia. (2025). Football in South America. <a href="https://en.wikipedia.org/wiki/Football_in_South_America" target="_blank">https://en.wikipedia.org/wiki/Football_in_South_America</a></div>
+
+  <div class="ref-item">Wikipedia. (2025). Superclásico. <a href="https://en.wikipedia.org/wiki/Supercl%C3%A1sico" target="_blank">https://en.wikipedia.org/wiki/Supercl%C3%A1sico</a></div>
+</div>
+
+</div><!-- /page -->
+
+<script>
+// Draw mindmap SVG connector lines after layout
+(function() {
+  function drawLines() {
+    const container = document.getElementById('mm-container');
+    const svg = document.getElementById('mm-lines');
+    const center = document.getElementById('mm-c');
+    const nodes = ['mm-1','mm-2','mm-3','mm-4','mm-5','mm-6'];
+    const cRect = container.getBoundingClientRect();
+    const cnRect = center.getBoundingClientRect();
+    const cx = cnRect.left - cRect.left + cnRect.width / 2;
+    const cy = cnRect.top  - cRect.top  + cnRect.height / 2;
+
+    svg.innerHTML = '';
+    nodes.forEach(function(id) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      const r = el.getBoundingClientRect();
+      const nx = r.left - cRect.left + r.width / 2;
+      const ny = r.top  - cRect.top  + r.height / 2;
+      const line = document.createElementNS('http://www.w3.org/2000/svg','line');
+      line.setAttribute('x1', cx);
+      line.setAttribute('y1', cy);
+      line.setAttribute('x2', nx);
+      line.setAttribute('y2', ny);
+      line.setAttribute('stroke', '#D8D0C0');
+      line.setAttribute('stroke-width', '1.5');
+      svg.appendChild(line);
+    });
+  }
+  window.addEventListener('load', drawLines);
+  window.addEventListener('resize', drawLines);
+})();
+</script>
+
+
+
+</body></html>
